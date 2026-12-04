@@ -1,19 +1,19 @@
 class Merod < Formula
   desc "Calimero node: runs apps, and a development cluster with merod local"
   homepage "https://github.com/calimero-network/core"
-  version "1.0.0-rc.40"
+  version "1.0.0-rc.41"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/calimero-network/core/releases/download/1.0.0-rc.40/merod_aarch64-apple-darwin.tar.gz"
-    sha256 "b2dbb849680e385dd4c4b252fdd1fb25609017ab5110233dd5dacb4ee1e15f65"
+    url "https://github.com/calimero-network/core/releases/download/1.0.0-rc.41/merod_aarch64-apple-darwin.tar.gz"
+    sha256 "e42c705475525d8984e27b8a1421395d6060e78bb711f85ac48c2a19fc8ada58"
   elsif OS.mac? && Hardware::CPU.intel?
-    odie "merod 1.0.0-rc.40 has no Intel macOS build"
+    odie "merod 1.0.0-rc.41 has no Intel macOS build"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/calimero-network/core/releases/download/1.0.0-rc.40/merod_aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "015e60d2e129d0ef4dce618bd5d48b8b049c138ce4c93f68505dae5c3e444fc3"
+    url "https://github.com/calimero-network/core/releases/download/1.0.0-rc.41/merod_aarch64-unknown-linux-gnu.tar.gz"
+    sha256 "59f12a85f2d91602fa35e80e911f06a8a20b28ac06bb5706526471793f64661f"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/calimero-network/core/releases/download/1.0.0-rc.40/merod_x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "fd2b3bf0afff67d8d4df72ba1f289993d47c9b490924b45ebedce48e2c7328c9"
+    url "https://github.com/calimero-network/core/releases/download/1.0.0-rc.41/merod_x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "6252011b35c007a8a74fa893823b42ffe2349915d9fca4201f665fec69c2b7a2"
   else
     odie "Unsupported platform"
   end
