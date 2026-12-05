@@ -1,19 +1,19 @@
 class Meroctl < Formula
   desc "Calimero's command line: make, ship and run apps, and reach nodes"
   homepage "https://github.com/calimero-network/core"
-  version "1.0.0-rc.41"
+  version "1.0.0-rc.42"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/calimero-network/core/releases/download/1.0.0-rc.41/meroctl_aarch64-apple-darwin.tar.gz"
-    sha256 "eef9c4c133dbc704dc0b2b14d5da437fdcaeb06b2e136ed92f758ba9a04c4840"
+    url "https://github.com/calimero-network/core/releases/download/1.0.0-rc.42/meroctl_aarch64-apple-darwin.tar.gz"
+    sha256 "8dc83b307d5c5cf679e4dcecd6501a224ce566a4435e6117e32e5214573eecba"
   elsif OS.mac? && Hardware::CPU.intel?
-    odie "meroctl 1.0.0-rc.41 has no Intel macOS build"
+    odie "meroctl 1.0.0-rc.42 has no Intel macOS build"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/calimero-network/core/releases/download/1.0.0-rc.41/meroctl_aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "a81a3d38dde3d2315f690184d8563fd62559cd8845f1821c16c3345eac7794b7"
+    url "https://github.com/calimero-network/core/releases/download/1.0.0-rc.42/meroctl_aarch64-unknown-linux-gnu.tar.gz"
+    sha256 "42abe2495dd8e35715fd49c5d90e1f4eb87cf5d8bbf2997cd5ce049529394bd1"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/calimero-network/core/releases/download/1.0.0-rc.41/meroctl_x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "0d6d285df57273f7eb9d8568b784fab850037eb131ffb485bee666ffb7e20f5d"
+    url "https://github.com/calimero-network/core/releases/download/1.0.0-rc.42/meroctl_x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "52413534bd932454b510e1a85d98447a940d2e68e3372d4717f1b46cd8b99882"
   else
     odie "Unsupported platform"
   end
